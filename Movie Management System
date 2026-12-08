@@ -49,7 +49,7 @@ class Movie {
     }
 }
 
-public class Main {
+public class MovieManagementSystem {
  static HashMap<Integer, Movie> movies =
             new HashMap<>();
 
