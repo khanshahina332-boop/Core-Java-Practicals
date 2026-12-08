@@ -1,0 +1,13 @@
+Enter Product ID: 200
+Enter Product Name: Perfume
+Enter Product Price: 2000
+Enter Quantity: 1
+
+------ PRODUCT BILL ------
+Product ID: 200
+Product Name: Perfume
+Price: 2000.0
+Quantity: 1
+Total Price: 2000.0
+Discount: 0.0
+Final Amount: 2000.0
