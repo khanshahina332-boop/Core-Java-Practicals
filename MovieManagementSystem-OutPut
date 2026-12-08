@@ -1,0 +1,140 @@
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 1
+Enter Movie ID: 110
+Enter Movie Name: HomeAlone
+Enter Director Name: XYZ
+Enter Genre: Comedy
+Enter Ticket Price: 270
+Movie added successfully!
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 2
+Movie ID: 110
+Movie Name: HomeAlone
+Director: XYZ
+Genre: Comedy
+Ticket Price: 270.0
+------------------------
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 3
+Enter Movie ID: 110
+Movie ID: 110
+Movie Name: HomeAlone
+Director: XYZ
+Genre: Comedy
+Ticket Price: 270.0
+------------------------
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 3
+Enter Movie ID: 120
+Error: Movie not found!
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 4
+Enter Movie ID: 110
+Enter New Movie Name: JungleBook
+Enter New Director: ABC
+Enter New Genre: Adventure
+Enter New Ticket Price: 399
+Movie updated successfully!
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 6
+Enter Genre: Adventure
+Movie ID: 110
+Movie Name: JungleBook
+Director: ABC
+Genre: Adventure
+Ticket Price: 399.0
+------------------------
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 6
+Enter Genre: Comedy
+No movies found in this genre!
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 5
+Enter Movie ID: 110
+Movie deleted successfully!
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 3
+Enter Movie ID: 110
+Error: Movie not found!
+
+===== MOVIE MANAGEMENT SYSTEM =====
+1. Add Movie
+2. Display All Movies
+3. Search Movie
+4. Update Movie
+5. Delete Movie
+6. Search By Genre
+7. Exit
+Enter Choice: 7
+Thank you!
